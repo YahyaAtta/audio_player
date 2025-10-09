@@ -17,16 +17,18 @@ class MyApp extends StatelessWidget {
       title: 'Audio Player',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
-          brightness: Brightness.dark,
           useMaterial3: true,
-          fontFamily: 'robotocondensed'),
+          fontFamily: 'robotocondensed',
+          brightness: Brightness.light),
+      darkTheme: ThemeData(
+        useMaterial3: true,
+        brightness: Brightness.dark,
+        fontFamily: 'robotocondensed',
+      ),
       initialRoute: '/splash',
       getPages: [
         GetPage(name: '/splash', page: () => const SplashScreen()),
-        GetPage(
-          name: '/home',
-          page: () => MyHomePage(),
-        ),
+        GetPage(name: '/home', page: () => MyHomePage()),
         GetPage(name: '/about', page: () => const About()),
       ],
     );
