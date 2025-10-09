@@ -1,6 +1,5 @@
 import 'package:audio_player/view/widgets/modern_icon.dart';
 import 'package:flutter/material.dart';
-import 'package:get/get.dart';
 
 class About extends StatefulWidget {
   const About({super.key});
