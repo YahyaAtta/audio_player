@@ -1,3 +1,4 @@
+import 'package:audio_player/view/screens/about.dart';
 import 'package:audio_player/view/screens/home_screen.dart';
 import 'package:audio_player/view/screens/splash_screen.dart';
 import 'package:flutter/material.dart';
@@ -26,6 +27,7 @@ class MyApp extends StatelessWidget {
           name: '/home',
           page: () => MyHomePage(),
         ),
+        GetPage(name: '/about', page: () => const About()),
       ],
     );
   }

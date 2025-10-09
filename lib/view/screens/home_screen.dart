@@ -1,4 +1,5 @@
 import 'package:audio_player/controller/home_controller.dart';
+import 'package:audio_player/view/screens/about.dart';
 import 'package:audio_player/view/widgets/custom_audio_player_title.dart';
 import 'package:audio_player/view/widgets/custom_search.dart';
 import 'package:audio_player/view/screens/play_audio.dart';
@@ -14,7 +15,18 @@ class MyHomePage extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        actions: const [CustomSearch()],
+        actions: [
+          const CustomSearch(),
+          IconButton(
+              onPressed: () {
+                Get.to(() => const About(),
+                    transition: Transition.rightToLeftWithFade);
+              },
+              icon: const Icon(
+                Icons.info,
+                size: 30,
+              ))
+        ],
         title: const CustomAudioPlayerTitle(),
       ),
       body: FutureBuilder<List<AudioTrack>>(
